@@ -1,0 +1,6 @@
+{
+  "name": "SentinelBank Fraud Monitor",
+  "description": "AI-Based Banking Fraud Detection & Real-Time Transaction Monitoring System with rule-based heuristics, ML anomaly scoring, WebSocket live streaming, and investigation case management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
